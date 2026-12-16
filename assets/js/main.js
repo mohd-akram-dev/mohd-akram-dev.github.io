@@ -267,6 +267,11 @@ $(document).ready(function () {
 	});
 	$(".main-menu li a").on("click", function (e) {
 		var element = $(this).parent("li");
+		// A plain link (no sub-menu) navigates, so close the mobile menu;
+		// otherwise it stays open over the section the visitor jumped to.
+		if (!element.children("ul").length) {
+			$(".main-menu, .header-bar").removeClass("active");
+		}
 		if (element.hasClass("open")) {
 			element.removeClass("open");
 			element.find("li").removeClass("open");
