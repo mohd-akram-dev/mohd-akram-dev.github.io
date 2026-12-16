@@ -8,35 +8,125 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!--<< Title >>-->
-    <title>Mohd Akram - Portfolio</title>
+    <title>Mohd Akram | Full Stack Developer (Laravel · Node.js)</title>
+    <meta
+      name="description"
+      content="Mohd Akram, Full Stack Developer in Noida, India with 4.5+ years of experience building ERP, CRM and e-commerce platforms with Laravel, Node.js and MySQL."
+    />
     <!--<< Favcion >>-->
-    <link rel="shortcut icon" href="assets/img/logo/ma-logo-2.png" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="assets/img/logo/ma-logo-2.png"
+    />
     <!--<< Bootstrap min.css >>-->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <!--<< Aos animation css >>-->
     <link rel="stylesheet" href="assets/css/aos.css" />
     <!--<< Main.css >>-->
     <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+      /* Template capitalises every link; keep email addresses as typed */
+      a[href^="mailto:"] {
+        text-transform: none;
+      }
+      /* Experience bullets */
+      .exp-role {
+        font-size: 0.8em;
+      }
+      .exp-list {
+        display: grid;
+        gap: 8px;
+      }
+      .exp-list li {
+        position: relative;
+        padding-left: 18px;
+        font-size: 16px;
+        line-height: 26px;
+      }
+      .exp-list li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 10px;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .exp-sub + .exp-sub {
+        margin-top: 20px;
+      }
+      .exp-sub .exp-sub-title {
+        font-weight: 500;
+      }
+      .exp-award {
+        margin-top: 16px;
+      }
+      .exp-award i {
+        margin-right: 6px;
+      }
+      /* Skill & project cards */
+      .info-card h5 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 16px;
+      }
+      .info-card .educa-head {
+        padding-bottom: 18px;
+        margin-bottom: 18px;
+      }
+      .info-card p {
+        margin-bottom: 0;
+      }
+      .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .skill-tags li {
+        padding: 6px 14px;
+        border: 1px solid var(--cmborder);
+        border-radius: 100px;
+        font-size: 14px;
+        line-height: 20px;
+      }
+      .project-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 18px;
+        text-transform: none;
+      }
+      @media (max-width: 1600px) {
+        .exp-list li {
+          font-size: 14px;
+          line-height: 24px;
+        }
+        .exp-list li::before {
+          top: 9px;
+        }
+      }
+    </style>
 
-    <link
-      rel="shortcut icon"
-      type="image/x-icon"
-      href="assets/img/logo/ma-logo-2.png"
-    />
     <!-- Open Graph Meta Tags -->
     <meta property="og:site_name" content="Mohd Akram Portfolio" />
-    <meta property="og:title" content="Mohd Akram | Full Stack Portfolio" />
+    <meta
+      property="og:title"
+      content="Mohd Akram | Full Stack Developer (Laravel · Node.js)"
+    />
     <meta
       property="og:description"
-      content="I'm a PHP Developer with 4+ years of experience in Laravel, JavaScript, and full-stack development. Explore my portfolio of real-world projects."
+      content="Full Stack Developer with 4.5+ years of experience building ERP, CRM and e-commerce platforms with Laravel, Node.js and MySQL."
     />
     <meta
       property="og:image"
       content="https://mohd-akram-dev.github.io/assets/img/logo/ma-logo-2.png"
     />
     <meta property="og:image:alt" content="Mohd Akram Portfolio Logo" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content="612" />
+    <meta property="og:image:height" content="408" />
     <meta property="og:url" content="https://mohd-akram-dev.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
@@ -74,6 +164,10 @@
               </li>
               <li class="menu-border"></li>
               <li>
+                <a href="#projects"> Projects </a>
+              </li>
+              <li class="menu-border"></li>
+              <li>
                 <a href="#ports"> Portfolio </a>
               </li>
               <li class="menu-border"></li>
@@ -97,34 +191,30 @@
             Available for work
           </span>
           <span class="fz-20 fw-500 white dixon"> Hi, I’m Mohd Akram, </span>
-          <h3 class="white">
-            Experienced Web Developer with a Focus on Scalability and
-            Performance
+          <h3 class="white" style="text-transform: none">
+            Full Stack Developer | Laravel · Node.js · AI-Assisted Development
           </h3>
           <div class="">
             <hr />
             <p class="pra-clr mb-30">
-              I have a strong background in building scalable web applications,
-              optimizing backend performance, and integrating APIs. Proficient
-              in modern web technologies, database management, and
-              problem-solving. Seeking opportunities to leverage my technical
-              expertise in a dynamic development team, contributing to
-              innovative, high-impact projects.
+              Full Stack Developer with 4.5+ years of experience building ERP,
+              CRM, and e-commerce platforms with Laravel, Node.js, and MySQL.
+              Currently developing an Integrated Business Platform ERP using
+              AI-assisted development with Claude Code, delivering features
+              faster without losing code quality. Strong in API integrations,
+              data automation (500K+ row pipelines), and leading small
+              development teams.
             </p>
           </div>
           <div class="banner-counter">
             <div class="counter-bitem">
-              <span class="stor-tilecount"> 5+ </span>
+              <span class="stor-tilecount"> 4.5+ </span>
               <span class="pra-clr"> Years of Experience </span>
             </div>
             <div class="counter-bitem">
               <span class="stor-tilecount"> 30+ </span>
               <span class="pra-clr"> Projects Completed </span>
             </div>
-            <!-- <div class="counter-bitem">
-              <span class="stor-tilecount"> 1k </span>
-              <span class="pra-clr"> Client </span>
-            </div> -->
           </div>
         </div>
         <div class="hero-right-wrap cmn-shadow">
@@ -137,7 +227,7 @@
             <cite
               style="font-size: 12px; font-weight: normal; font-style: normal"
             >
-              mohdakram.akku143@gmail.com
+              mohdakram.dev21@gmail.com
             </cite>
             <cite
               style="font-size: 12px; font-weight: normal; font-style: normal"
@@ -145,14 +235,17 @@
               +91 9044487771
             </cite>
             <hr />
-            <span class="d-block"> Base in India, </span>
+            <span class="d-block"> Based in Noida, India </span>
+            <span class="d-block pra-clr" style="font-size: 14px">
+              English · Hindi · Urdu
+            </span>
           </span>
           <ul
             class="right-social-com d-flex cmn-social gap-xxl-3 gap-2 justify-content-center"
           >
             <li>
               <a
-                href="https://www.linkedin.com/in/mohd-akram-425841196/"
+                href="https://www.linkedin.com/in/mohd-akram-dev/"
                 target="_blank"
               >
                 <i class="bi bi-linkedin"></i>
@@ -171,7 +264,7 @@
           </ul>
           <div class="text-center">
             <a
-              href="assets/docs/Mohd-Akram-PHP Laravel Developer-Resume-2026.pdf"
+              href="assets/docs/Mohd-Akram-Resume-2026.pdf"
               target="_blank"
               class="cv-btn"
             >
@@ -214,34 +307,32 @@
                   data-aos="fade-down"
                   data-aos-duration="1500"
                 >
-                  To Create Artistic And
-                  <span class="text-storkes d-block"> Creative Design </span>
+                  Building Reliable Business
+                  <span class="text-storkes d-block"> Software That Scales </span>
                 </h3>
               </div>
               <div class="about-content-inner d-flex justify-content-start">
                 <div class="boxes">
-                  <a href="javascript:void(0);" class="arrow">
-                    <img src="assets/img/blog/arrow-down.png" alt="img" />
-                  </a>
+                  <span class="arrow">
+                    <img src="assets/img/blog/arrow-down.png" alt="" />
+                  </span>
                   <div class="right-comp">
                     <p class="pra-clr">
-                      I am a Web Developer with extensive experience in
-                      designing, developing, and maintaining scalable web
-                      applications. My core expertise includes PHP, Laravel,
-                      CodeIgniter, OpenCart, WordPress, Node.js, and REST APIs,
-                      complemented by frontend technologies like HTML, CSS,
-                      JavaScript, jQuery, React.js, and Bootstrap. I also have a
-                      strong background in MySQL and MongoDB database management
-                      and performance optimization, ensuring fast and reliable
-                      web applications.
+                      I'm a Full Stack Developer with 4.5+ years of experience
+                      building ERP, CRM, and e-commerce platforms. On the
+                      backend I work with PHP 8, Laravel, CodeIgniter, Node.js
+                      and RESTful APIs; on the frontend with JavaScript,
+                      Alpine.js, Bootstrap and jQuery; and I manage data in
+                      MySQL, MongoDB and Redis. I ship with Docker, Git and
+                      cPanel/WHM.
                     </p>
                     <p class="pra-clr">
-                      I have successfully delivered e-commerce and
-                      enterprise-level projects, focusing on high performance,
-                      secure architecture, and seamless deployments. I am
-                      passionate about leveraging my skills to contribute to
-                      innovative projects and collaborate with dynamic
-                      development teams.
+                      Right now I'm building SG-IBP, a live 23-module ERP for a
+                      solar EPC and manufacturing company, using Claude Code as
+                      an AI pair programmer for planning, implementation, tests
+                      and code review. I also build data automation that
+                      processes 500,000+ row datasets, and I've led a team of 3
+                      developers through planning, code reviews and releases.
                     </p>
                   </div>
                 </div>
@@ -285,38 +376,69 @@
             <div class="education-inner">
               <div class="education-item cmn-shadow round8">
                 <div class="educa-head">
-                  <h5>
-                    <a href="javascript:void(0)" class="white">
-                      Routa Digital India
-                      <span style="font-size: 18px"> ( PHP Developer ) </span>
-                    </a>
+                  <h5 class="white">
+                    Routa Digital India
+                    <span class="exp-role"> ( Full Stack Developer ) </span>
                   </h5>
                   <span class="pra-clr">
                     ( 02/2024 - Present ) - Noida | India
                   </span>
                 </div>
-                <p class="pra-clr">
-                  Developed and optimized scalable web applications using
-                  Laravel and Node.js. Integrated REST APIs for seamless
-                  third-party communication.
-                </p>
+                <ul class="exp-list pra-clr">
+                  <li>
+                    Developing SG-IBP (Integrated Business Platform), a live
+                    ERP for a solar EPC and manufacturing company covering
+                    sales, procurement and supply chain, inventory, production
+                    and QC, projects, HR and expense management, built with
+                    Laravel, MySQL, Redis, Alpine.js and Docker.
+                  </li>
+                  <li>
+                    Using Claude Code as an AI pair programmer for feature
+                    planning, implementation, test writing, code review and
+                    security updates. Shipped 23 ERP modules backed by 110+
+                    automated test files in under 2 months as the sole
+                    developer.
+                  </li>
+                  <li>
+                    Built Node.js automation scripts that process Excel/CSV
+                    datasets of 500,000+ rows, cutting manual workload by 70%
+                    and saving 15+ hours a week.
+                  </li>
+                  <li>
+                    Led a team of 3 developers on a large-scale Laravel
+                    project, covering task planning, code reviews and releases,
+                    delivered on schedule.
+                  </li>
+                  <li>
+                    Managed deployments and version control using Git,
+                    cPanel/WHM, and Docker.
+                  </li>
+                </ul>
               </div>
               <div class="education-item cmn-shadow round8">
                 <div class="educa-head">
-                  <h5>
-                    <a href="javascript:void(0)" class="white">
-                      Alobha Technologies
-                      <span style="font-size: 18px"> ( PHP Developer ) </span>
-                    </a>
+                  <h5 class="white">
+                    Alobha Technologies
+                    <span class="exp-role"> ( PHP Developer ) </span>
                   </h5>
                   <span class="pra-clr">
                     ( 11/2023 - 01/2024 ) - Noida | India
                   </span>
                 </div>
-                <p class="pra-clr">
-                  Built dynamic web pages using Laravel for enhanced user
-                  experience. Designed REST APIs for mobile and web integration.
-                </p>
+                <ul class="exp-list pra-clr">
+                  <li>
+                    Optimized slow database queries, reducing page load time by
+                    40%.
+                  </li>
+                  <li>
+                    Built custom Laravel modules for enterprise web
+                    applications, delivered to client requirements on schedule.
+                  </li>
+                  <li>
+                    Worked in an Agile/Scrum team with daily stand-ups and
+                    sprint-based delivery.
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
@@ -327,45 +449,70 @@
             </div>
           </div>
           <div class="col-lg-5 col-md-6">
-            <div class="education-item cmn-shadow round8">
-              <div class="educa-head">
-                <h5>
-                  <a href="javascript:void(0)" class="white">
-                    Apsidata Solution Pvt Ltd
-                    <span style="font-size: 18px">
-                      ( Associate Software Developer )
-                    </span>
-                  </a>
-                </h5>
-                <span class="pra-clr">
-                  ( 03/2022 - 10/2023 ) - Noida | India
-                </span>
-              </div>
-              <p class="pra-clr">
-                Contributed to enterprise-level projects with complex business
-                logic. Worked closely with clients to gather requirements and
-                deliver tailored solutions.
-              </p>
-            </div>
             <div class="education-inner">
               <div class="education-item cmn-shadow round8">
                 <div class="educa-head">
-                  <h5>
-                    <a href="javascript:void(0)" class="white">
-                      FireFlies Infotech Pvt Ltd
-                      <span style="font-size: 18px">
-                        ( PHP Web Developer )
-                      </span>
-                    </a>
+                  <h5 class="white">
+                    Apsidata Solutions Pvt Ltd
+                    <span class="exp-role">
+                      ( Associate Software Developer )
+                    </span>
                   </h5>
                   <span class="pra-clr">
-                    ( 07/2021 - 03/2022 ) - Noida | India
+                    ( 03/2022 - 10/2023 ) - Noida | India
                   </span>
                 </div>
-                <p class="pra-clr">
-                  Developed and maintained client websites using PHP, MySQL, and
-                  JavaScript. Optimized website speed and performance.
+                <ul class="exp-list pra-clr">
+                  <li>
+                    Built ERP applications using Laravel and CodeIgniter,
+                    including Myprocure and Darpan Printers.
+                  </li>
+                  <li>
+                    Implemented user authentication, role-based access control
+                    (RBAC), and third-party API integrations.
+                  </li>
+                  <li>
+                    Developed responsive UI components with Bootstrap, jQuery,
+                    and AJAX.
+                  </li>
+                </ul>
+                <p class="white exp-award mb-0">
+                  <i class="bi bi-award"></i> Excellence Award (20/04/2023)
                 </p>
+              </div>
+              <div class="education-item cmn-shadow round8">
+                <div class="educa-head">
+                  <h5 class="white">Earlier Career</h5>
+                  <span class="pra-clr">
+                    ( 11/2017 - 04/2021 ) - Greater Noida | India
+                  </span>
+                </div>
+                <div class="exp-sub">
+                  <span class="white d-block exp-sub-title">
+                    SMT Engineer, Vivo Mobile India Pvt Ltd
+                  </span>
+                  <span class="pra-clr d-block mb-2"> ( 09/2018 - 04/2021 ) </span>
+                  <ul class="exp-list pra-clr">
+                    <li>
+                      Led a team of 20+ technicians in SMT board repair and
+                      introduced quality control measures that reduced defect
+                      rates by 20%.
+                    </li>
+                  </ul>
+                </div>
+                <div class="exp-sub">
+                  <span class="white d-block exp-sub-title">
+                    Repair Technician, Mariam Electronics Pvt Ltd
+                  </span>
+                  <span class="pra-clr d-block mb-2"> ( 11/2017 - 09/2018 ) </span>
+                  <ul class="exp-list pra-clr">
+                    <li>
+                      Diagnosed and repaired faults in mobile phones and
+                      electronic boards at component level, using multimeters,
+                      soldering and rework stations.
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -478,103 +625,261 @@
             data-aos="fade-down"
             data-aos-duration="1500"
           >
-            I Craft Wonderful Digital Experiences
-            <span class="text-storkes d-block"> For Brands </span>
+            My Technical
+            <span class="text-storkes d-block"> Toolkit </span>
           </h2>
         </div>
-        <div class="row g-xxl-4 g-3 justify-content-center">
-          <div
-            class="col-lg-3 col-md-6 col-sm-6"
-            data-aos="fade-up"
-            data-aos-duration="1200"
-          >
-            <div class="exprience-item cmn-shadow round50 d-center">
-              <div class="box d-flex">
-                <div class="expri-icon">
-                  <img src="assets/img/project/s2.png" alt="img" />
-                </div>
-                <div class="expri-cont">
-                  <span class="white sub-wu"> Backend Development </span>
-                  <div class="odometer-item">
-                    <h3 class="counters d-flex align-items-center">
-                      <span class="odometer" data-odometer-final="95"></span>
-                      <span> %</span>
-                    </h3>
-                  </div>
-                </div>
-              </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-hdd-stack"></i> Backend</h5>
+              <ul class="skill-tags pra-clr">
+                <li>PHP 8</li>
+                <li>Laravel</li>
+                <li>CodeIgniter</li>
+                <li>Node.js</li>
+                <li>RESTful APIs</li>
+              </ul>
             </div>
           </div>
-          <div
-            class="col-lg-3 col-md-6 col-sm-6"
-            data-aos="fade-up"
-            data-aos-duration="1500"
-          >
-            <div class="exprience-item cmn-shadow round50 d-center">
-              <div class="box d-flex">
-                <div class="expri-icon">
-                  <img src="assets/img/project/s1.png" alt="img" />
-                </div>
-                <div class="expri-cont">
-                  <span class="white sub-wu"> Front-end-Development </span>
-                  <div class="odometer-item">
-                    <h3 class="counters d-flex align-items-center">
-                      <span class="odometer" data-odometer-final="70"></span>
-                      <span> %</span>
-                    </h3>
-                  </div>
-                </div>
-              </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1200">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-window-sidebar"></i> Frontend</h5>
+              <ul class="skill-tags pra-clr">
+                <li>JavaScript</li>
+                <li>Alpine.js</li>
+                <li>Bootstrap</li>
+                <li>jQuery</li>
+                <li>AJAX</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
             </div>
           </div>
-          <div
-            class="col-lg-3 col-md-6 col-sm-6"
-            data-aos="fade-up"
-            data-aos-duration="1600"
-          >
-            <div class="exprience-item cmn-shadow round50 d-center">
-              <div class="box d-flex">
-                <div class="expri-icon">
-                  <img src="assets/img/project/s3.png" alt="img" />
-                </div>
-                <div class="expri-cont">
-                  <span class="white sub-wu"> UI/UX Design </span>
-                  <div class="odometer-item">
-                    <h3 class="counters d-flex align-items-center">
-                      <span class="odometer" data-odometer-final="70"></span>
-                      <span> %</span>
-                    </h3>
-                  </div>
-                </div>
-              </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1400">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-database"></i> Databases</h5>
+              <ul class="skill-tags pra-clr">
+                <li>MySQL</li>
+                <li>MongoDB</li>
+                <li>Redis</li>
+              </ul>
             </div>
           </div>
-          <div
-            class="col-lg-3 col-md-6 col-sm-6"
-            data-aos="fade-up"
-            data-aos-duration="1800"
-          >
-            <div class="exprience-item cmn-shadow round50 d-center">
-              <div class="box d-flex">
-                <div class="expri-icon">
-                  <img src="assets/img/project/s4.png" alt="img" />
-                </div>
-                <div class="expri-cont">
-                  <span class="white sub-wu"> Wordpress </span>
-                  <div class="odometer-item">
-                    <h3 class="counters d-flex align-items-center">
-                      <span class="odometer" data-odometer-final="75"></span>
-                      <span> %</span>
-                    </h3>
-                  </div>
-                </div>
-              </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-tools"></i> DevOps &amp; Tools</h5>
+              <ul class="skill-tags pra-clr">
+                <li>Docker</li>
+                <li>Git</li>
+                <li>GitLab</li>
+                <li>cPanel/WHM</li>
+                <li>Jira</li>
+                <li>Postman</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1200">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-robot"></i> AI &amp; Testing</h5>
+              <ul class="skill-tags pra-clr">
+                <li>Claude Code (AI-assisted development)</li>
+                <li>PHPUnit</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1400">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <h5 class="white"><i class="bi bi-cart3"></i> CMS &amp; E-commerce</h5>
+              <ul class="skill-tags pra-clr">
+                <li>OpenCart</li>
+                <li>WordPress</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
     </section>
     <!--<< Exprience >>-->
+
+    <!--<< Projects >>-->
+    <section
+      class="exprience-section-v1 check-box-style mb-common pt-100 pb-100"
+      id="projects"
+    >
+      <div class="container">
+        <div class="section-title text-center mb-60">
+          <span
+            class="section-sub"
+            data-aos="fade-down"
+            data-aos-duration="1000"
+          >
+            Key Projects
+          </span>
+          <h2
+            class="stitle fw-500 mt-3"
+            data-aos="fade-down"
+            data-aos-duration="1500"
+          >
+            Things I've
+            <span class="text-storkes d-block"> Built </span>
+          </h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">SG-IBP</h5>
+                <ul class="skill-tags pra-clr">
+                  <li>Laravel</li>
+                  <li>MySQL</li>
+                  <li>Redis</li>
+                  <li>Alpine.js</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+              <p class="pra-clr">
+                Live 23-module ERP for a solar EPC and manufacturing company,
+                covering sales, procurement, inventory, production and QC,
+                projects, HR, and expenses. Built as the sole developer using
+                AI-assisted development with Claude Code.
+              </p>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1200">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">MindFirst</h5>
+                <ul class="skill-tags pra-clr"><li>Laravel</li></ul>
+              </div>
+              <p class="pra-clr">
+                Mental health platform connecting patients with therapists.
+                Built appointment scheduling, therapist profiles, and online
+                payment integration.
+              </p>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1400">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">Myprocure</h5>
+                <ul class="skill-tags pra-clr"><li>Laravel</li></ul>
+              </div>
+              <p class="pra-clr">
+                Procurement CRM for purchase requests, RFPs, and purchase
+                orders, with inventory tracking and approval workflows for
+                asset allocation.
+              </p>
+              <a
+                href="https://myprocure.in/"
+                target="_blank"
+                rel="noopener"
+                class="project-link white"
+              >
+                Visit site <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1600">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">ITS Education Group Websites</h5>
+                <ul class="skill-tags pra-clr"><li>Laravel</li></ul>
+              </div>
+              <p class="pra-clr">
+                Built multiple independent institutional websites, including
+                ITS The Education Group, ITS College of Pharmacy, and ITS
+                Institute of Health and Allied Sciences, each with an admin
+                panel for content management.
+              </p>
+              <a
+                href="https://pharmacy.its.edu.in/"
+                target="_blank"
+                rel="noopener"
+                class="project-link white"
+              >
+                Visit site <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">Scholars Degree College</h5>
+                <ul class="skill-tags pra-clr"><li>Laravel</li></ul>
+              </div>
+              <p class="pra-clr">
+                College website with an admin panel for content management,
+                plus a separate HR portal for staff management.
+              </p>
+              <a
+                href="https://scholarsdegreecollegeedu.in/"
+                target="_blank"
+                rel="noopener"
+                class="project-link white"
+              >
+                Visit site <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1200">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">Darpan Printers</h5>
+                <ul class="skill-tags pra-clr"><li>CodeIgniter</li></ul>
+              </div>
+              <p class="pra-clr">
+                Printing press management system with job creation, automated
+                cost calculation, PO management, and purchase and payment
+                tracking.
+              </p>
+              <a
+                href="https://darpanprinters.com/topuser"
+                target="_blank"
+                rel="noopener"
+                class="project-link white"
+              >
+                Visit site <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1400">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">Mawaad Foundation</h5>
+                <ul class="skill-tags pra-clr"><li>OpenCart</li></ul>
+              </div>
+              <p class="pra-clr">
+                B2B and B2C e-commerce platform for construction materials,
+                supporting both bulk and individual orders between suppliers
+                and buyers.
+              </p>
+              <a
+                href="https://mawaad.rdprojects.tech/"
+                target="_blank"
+                rel="noopener"
+                class="project-link white"
+              >
+                Visit site <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1600">
+            <div class="education-item info-card cmn-shadow round8 h-100">
+              <div class="educa-head">
+                <h5 class="white">CareCrew Services</h5>
+                <ul class="skill-tags pra-clr"><li>Laravel</li></ul>
+              </div>
+              <p class="pra-clr">
+                Service booking platform connecting users with skilled
+                professionals, with service listings and online booking.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--<< Projects >>-->
 
     <!--<< Connected >>-->
     <!-- Text SLider Start -->
@@ -595,18 +900,20 @@
         <div class="mycustom-marque2">
           <div class="scrolling-wrap">
             <div class="comm">
-              <div class="cmn-textslide">Web Desgning</div>
+              <div class="cmn-textslide">Laravel Development</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide textitalick">Branding & Identity</div>
+              <div class="cmn-textslide textitalick">ERP &amp; CRM Systems</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide">Web Development /</div>
+              <div class="cmn-textslide">API Integrations</div>
+              <div><span class="slach">/</span></div>
             </div>
             <div class="comm">
-              <div class="cmn-textslide">Web Design</div>
+              <div class="cmn-textslide">Laravel Development</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide textitalick">Branding & Identity</div>
+              <div class="cmn-textslide textitalick">ERP &amp; CRM Systems</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide">Web Development</div>
+              <div class="cmn-textslide">API Integrations</div>
+              <div><span class="slach">/</span></div>
             </div>
           </div>
         </div>
@@ -615,18 +922,20 @@
         <div class="mycustom-marque">
           <div class="scrolling-wrap">
             <div class="comm">
-              <div class="cmn-textslide">Web Design</div>
+              <div class="cmn-textslide">Laravel Development</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide textitalick">Branding & Identity</div>
+              <div class="cmn-textslide textitalick">ERP &amp; CRM Systems</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide">Web Development /</div>
+              <div class="cmn-textslide">API Integrations</div>
+              <div><span class="slach">/</span></div>
             </div>
             <div class="comm">
-              <div class="cmn-textslide">Web Design</div>
+              <div class="cmn-textslide">Laravel Development</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide textitalick">Branding & Identity</div>
+              <div class="cmn-textslide textitalick">ERP &amp; CRM Systems</div>
               <div><span class="slach">/</span></div>
-              <div class="cmn-textslide">Web Development</div>
+              <div class="cmn-textslide">API Integrations</div>
+              <div><span class="slach">/</span></div>
             </div>
           </div>
         </div>
@@ -742,7 +1051,7 @@
                 class="d-flex flex-wrap align-items-center gap-md-4 gap-2 white"
               >
                 <span class="pra-clr"> Selected work * </span>
-                (2021-2025)
+                (2022 - Present)
               </div>
               <img
                 src="assets/img/blog/half-arrow.png"
@@ -895,7 +1204,7 @@
                     />
                   </div>
                   <div class="working-content">
-                    <h4 class="mb-xxl-2 mb-2">Project 9</h4>
+                    <h4 class="mb-xxl-2 mb-2">Mawaad Foundation</h4>
                   </div>
                 </div>
               </div>
@@ -936,25 +1245,30 @@
     <!--<<  Footer >>-->
     <div class="footer-section check-box-style pt-10" id="conts">
       <div class="container p-0">
-        <a class="infomail d-center cmborder round100" target="_blank"
-          >LET’S WITH TALK
+        <a
+          href="mailto:mohdakram.dev21@gmail.com"
+          class="infomail d-center cmborder round100"
+          >LET’S TALK
         </a>
         <div class="footer-topping-wrap check-box-style round30">
           <div class="row justify-content-between">
             <div class="col-xl-4 col-lg-6">
               <div class="contact-left">
                 <p class="pra-clr fz16 pragraph-one">
-                  Great! We're excited to hear from you and let's start
-                  something special togerter. call us for any inquery.
+                  Have a project or a role in mind? I'd love to hear from you.
+                  Call or email me and let's talk.
                 </p>
                 <div class="contact-infos">
-                  <a href="javascript:void(0)">
-                    Sec-44 Gali No-4, Near Bhumia Mata Mandir, Chhalera, Noida,
-                    India.
+                  <a
+                    href="https://maps.google.com/?q=Noida,+India"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    Noida, India
                   </a>
-                  <a href="call:+917078408180"> (+91) 9044487771 </a>
-                  <a href="mailto:mohdakram.akku143@gmail.com">
-                    mohdakram.akku143@gmail.com
+                  <a href="tel:+919044487771"> (+91) 9044487771 </a>
+                  <a href="mailto:mohdakram.dev21@gmail.com">
+                    mohdakram.dev21@gmail.com
                   </a>
                 </div>
                 <div class="footer-social">
@@ -963,7 +1277,7 @@
                   >
                     <li>
                       <a
-                        href="https://www.linkedin.com/in/mohd-akram-425841196/"
+                        href="https://www.linkedin.com/in/mohd-akram-dev/"
                         target="_blank"
                       >
                         <i class="bi bi-linkedin"></i>
