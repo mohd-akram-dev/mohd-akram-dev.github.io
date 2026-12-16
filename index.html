@@ -1301,27 +1301,29 @@
               </div>
             </div>
             <div class="col-xl-7 col-lg-6">
-              <form action="#" class="cmn-contact-form row g-4">
+              <form
+                action="mailto:mohdakram.dev21@gmail.com"
+                method="post"
+                enctype="text/plain"
+                class="cmn-contact-form row g-4"
+              >
                 <div class="col-lg-6">
-                  <input type="text" placeholder="Name" />
+                  <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required />
                 </div>
                 <div class="col-lg-6">
-                  <input type="email" placeholder="Email" />
+                  <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required />
                 </div>
                 <div class="col-lg-12">
-                  <input type="text" placeholder="Subject" />
+                  <input type="text" name="subject" placeholder="Subject" aria-label="Subject" />
                 </div>
                 <div class="col-lg-12">
-                  <textarea
-                    name="message"
-                    rows="5"
-                    placeholder="Message"
-                  ></textarea>
+                  <textarea name="message" rows="5" placeholder="Message" aria-label="Message" required></textarea>
                 </div>
                 <div class="col-lg-12">
                   <div class="btns">
                     <button type="submit" class="cmn-btn">Send Message</button>
                   </div>
+                  <p class="form-status pra-clr mt-3 mb-0" role="status" aria-live="polite"></p>
                 </div>
               </form>
             </div>

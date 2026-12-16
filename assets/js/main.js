@@ -358,10 +358,47 @@ $(function () {
 		}
 	});
 
-	$("form").submit(function (event) {
+	$("#search form").submit(function (event) {
 		event.preventDefault();
 		return false;
 	});
 });
 
 //>> Search Popup <<//
+
+//>> Contact Form <<//
+// The site is static (GitHub Pages), so there is no server to post to.
+// Hand the message to the visitor's email app, addressed to the form's
+// mailto: action, and tell them what happened.
+$(function () {
+	$(".cmn-contact-form").on("submit", function (event) {
+		event.preventDefault();
+		var $form = $(this);
+		var to = ($form.attr("action") || "").replace(/^mailto:/i, "");
+		var name = $.trim($form.find('[name="name"]').val());
+		var email = $.trim($form.find('[name="email"]').val());
+		var subject =
+			$.trim($form.find('[name="subject"]').val()) ||
+			"Portfolio enquiry from " + name;
+		var body =
+			$form.find('[name="message"]').val() +
+			"\n\n- " + name + " (" + email + ")";
+
+		window.location.href =
+			"mailto:" + to +
+			"?subject=" + encodeURIComponent(subject) +
+			"&body=" + encodeURIComponent(body);
+
+		$form
+			.find(".form-status")
+			.empty()
+			.append(
+				document.createTextNode(
+					"Opening your email app with your message. If nothing opens, email me at "
+				),
+				$("<a>").attr("href", "mailto:" + to).text(to),
+				document.createTextNode(".")
+			);
+	});
+});
+//>> Contact Form <<//
